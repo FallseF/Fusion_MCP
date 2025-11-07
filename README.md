@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides enhanced AI interactions through fusion algorithms and data transformation capabilities.
 
+<a href="https://glama.ai/mcp/servers/@FallseF/Fusion_MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@FallseF/Fusion_MCP/badge" alt="Fusion Server MCP server" />
+</a>
+
 ## Features
 
 - **Data Analysis**: Analyze data using statistical, machine learning, or hybrid methods
